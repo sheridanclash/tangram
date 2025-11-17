@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Creator: CorelDRAW -->
+
+<svg
+   xml:space="preserve"
+   width="210mm"
+   height="230mm"
+   version="1.1"
+   style="clip-rule:evenodd;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+   viewBox="0 0 21000 23000"
+   id="svg51"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"><title
+   id="title161">Tangram Puzzle SVG Template</title>
+ <defs
+   id="defs35"><font
+     id="FontID0"
+     horiz-adv-x="666"
+     font-variant="normal"
+     style="fill-rule:nonzero"
+     font-weight="400"
+     horiz-origin-x="0"
+     horiz-origin-y="0"
+     vert-origin-x="512"
+     vert-origin-y="768"
+     vert-adv-y="1024">
+	<font-face
+   font-family="Arial"
+   id="font-face2">
+		<font-face-src>
+			<font-face-name
+   name="Arial" />
+		</font-face-src>
+	</font-face>
+   <missing-glyph
+   id="missing-glyph6"><path
+     d="M0 0z"
+     id="path4" /></missing-glyph>
+   <glyph
+   unicode="."
+   horiz-adv-x="277"
+   d="M90.9918 0l0 100.005 100.005 0 0 -100.005 -100.005 0z"
+   id="glyph8" />
+   <glyph
+   unicode="a"
+   horiz-adv-x="556"
+   d="M404.998 64.9941c-32.6624,-27.8334 -64.1672,-47.3316 -94.3324,-58.8255 -30.1652,-11.4939 -62.4969,-17.1664 -97.1604,-17.1664 -57.0063,0 -100.832,13.8257 -131.51,41.6591 -30.6614,27.668 -45.992,63.175 -45.992,106.339 0,25.3361 5.8379,48.5058 17.3318,69.4925 11.6593,21.0032 26.8245,37.6734 45.4959,50.3415 18.8367,12.6681 39.8399,22.3262 63.3403,28.8256 17.3318,4.51486 43.4948,8.8478 78.3237,13.1807 70.9974,8.31859 123.505,18.4894 157.011,30.1652 0.330759,11.99 0.496138,19.6636 0.496138,22.8224 0,35.6724 -8.33512,60.8431 -25.0054,75.5123 -22.4916,19.829 -55.9975,29.6525 -100.336,29.6525 -41.4937,0 -72.1551,-7.32631 -91.8352,-21.8301 -19.829,-14.5038 -34.3328,-40.1707 -43.8256,-77.1661l-85.9973 12.0065c7.82245,36.83 20.6559,66.6645 38.6657,89.338 17.9933,22.657 43.9909,39.9888 77.993,52.3261 33.8366,12.1719 73.3458,18.3406 117.998,18.3406 44.3382,0 80.5067,-5.17638 108.34,-15.678 27.668,-10.5016 48.1585,-23.5004 61.1739,-39.3272 12.9988,-15.8434 22.1608,-35.8377 27.4861,-59.9997 2.84453,-14.9999 4.33294,-42.0064 4.33294,-80.8375l0 -116.659c0,-81.499 1.83571,-133.015 5.50714,-154.845 3.50604,-21.8301 10.8324,-42.6679 21.4993,-62.6623l-92.0006 0c-8.83126,18.506 -14.5038,40.1707 -17.001,64.9941zm-6.99555 194.999c-32.0009,-12.9988 -79.994,-23.9966 -143.996,-32.9932 -36.3339,-5.15984 -62.0008,-10.9977 -77.0007,-17.4971 -14.9999,-6.49941 -26.5103,-16.0087 -34.6801,-28.3295 -8.15321,-12.5027 -12.3208,-26.3449 -12.3208,-41.6756 0,-23.1697 8.83126,-42.6679 26.6592,-58.164 17.8279,-15.4961 43.8421,-23.335 78.0095,-23.335 33.8201,0 63.9853,7.34285 90.4956,22.1608 26.3284,14.6692 45.8266,34.8455 58.164,60.347 9.49278,19.829 14.173,48.9854 14.173,87.4857l0.496138 32.0009z"
+   id="glyph10" />
+   <glyph
+   unicode="c"
+   horiz-adv-x="500"
+   d="M404.998 190.004l85.9973 -12.0065c-9.49278,-59.1728 -33.4893,-105.33 -72.3204,-138.836 -38.8476,-33.4893 -86.6754,-50.1596 -143.169,-50.1596 -70.832,0 -127.838,23.1697 -170.837,69.4925 -43.164,46.3393 -64.6634,112.673 -64.6634,199.001 0,55.9975 9.3274,104.834 27.8334,146.84 18.4894,41.8245 46.6535,73.3293 84.6577,94.1671 37.8388,21.0032 79.0018,31.5048 123.671,31.5048 56.1629,0 102.337,-14.173 137.993,-42.6679 35.8377,-28.5114 58.842,-69.0128 68.8475,-121.339l-85.005 -12.9988c-8.16975,34.8289 -22.5081,60.9919 -43.3294,78.671 -20.6724,17.4971 -45.6778,26.3284 -74.9996,26.3284 -44.3382,0 -80.3413,-15.8434 -108.175,-47.497 -27.668,-31.8355 -41.4937,-81.8463 -41.4937,-150.512 0,-69.6578 13.3296,-120.165 39.9888,-151.653 26.8411,-31.5048 61.67,-47.3481 104.503,-47.3481 34.6635,0 63.5057,10.5016 86.51,31.6702 23.1531,21.0032 37.8223,53.5003 43.9909,97.3424z"
+   id="glyph12" />
+   <glyph
+   unicode="e"
+   horiz-adv-x="556"
+   d="M419.998 167.992l91.0083 -11.99c-14.173,-52.8387 -40.6668,-94.0017 -79.3325,-123.175 -38.6657,-29.1564 -88.015,-43.8256 -148.18,-43.8256 -75.6611,0 -135.661,23.335 -179.999,70.0051 -44.3217,46.4882 -66.4991,111.995 -66.4991,196.157 0,87.0061 22.3428,154.663 67.1771,202.673 44.8344,48.1585 102.998,72.1716 174.492,72.1716 69.1617,0 125.672,-23.5004 169.497,-70.6666 43.8421,-47.1828 65.8376,-113.5 65.8376,-199.001 0,-5.17638 -0.165379,-12.9988 -0.496138,-23.335l-386.508 0c3.34067,-56.8409 19.3329,-100.501 48.3404,-130.666 28.8256,-30.1652 64.9941,-45.347 108.158,-45.347 32.1663,0 59.6689,8.5005 82.3424,25.5015 22.8389,17.001 40.8322,44.1729 54.1618,81.499zm-287.992 141.003l289.001 0c-3.8368,43.6767 -14.9999,76.3392 -33.1751,98.1692 -27.8334,33.8366 -64.1672,50.8376 -108.671,50.8376 -40.3195,0 -74.1562,-13.495 -101.659,-40.5014 -27.3372,-27.0065 -42.5025,-63.175 -45.4959,-108.505z"
+   id="glyph14" />
+   <glyph
+   unicode="f"
+   horiz-adv-x="277"
+   d="M87.0061 0l0 451.006 -78.0095 0 0 67.9875 78.0095 0 0 55.0052c0,34.8289 2.99337,60.6612 9.16202,77.4968 8.5005,22.6735 23.1697,41.1629 44.5036,55.336 21.1686,14.173 51.003,21.1686 89.3214,21.1686 24.84,0 52.1772,-2.99337 82.1771,-8.83126l-13.1642 -77.0007c-18.3406,3.15875 -35.507,4.82908 -51.8465,4.82908 -26.6592,0 -45.4959,-5.65598 -56.659,-17.001 -10.9977,-11.3285 -16.5049,-32.4971 -16.5049,-63.4892l0 -47.5135 100.997 0 0 -67.9875 -99.9884 0 0 -451.006 -87.9984 0z"
+   id="glyph16" />
+   <glyph
+   unicode="m"
+   horiz-adv-x="832"
+   d="M66.0029 0l0 518.994 79.0018 0 0 -73.3293c16.1576,25.3361 37.8223,45.8432 64.8287,61.1739 27.0065,15.4961 57.6678,23.1697 92.166,23.1697 38.335,0 69.8397,-8.00437 94.3324,-23.8477 24.5092,-15.9922 41.841,-38.153 51.8299,-66.8298 41.3449,60.4958 94.8451,90.6776 160.832,90.6776 51.6811,0 91.5045,-14.173 119.172,-42.6679 27.8334,-28.5114 41.841,-72.337 41.841,-131.51l0 -355.83 -88.015 0 0 326.674c0,34.9943 -2.99337,60.3304 -8.66588,75.8265 -5.65598,15.4961 -15.9922,27.8334 -31.1575,37.3261 -14.9999,9.50932 -32.6624,14.173 -52.8387,14.173 -36.6646,0 -66.9952,-12.1719 -91.1572,-36.3339 -24.1785,-24.3273 -36.1685,-63.1584 -36.1685,-116.493l0 -301.173 -87.9984 0 0 336.828c0,39.013 -7.17747,68.3348 -21.4993,87.833 -14.3384,19.4982 -37.8388,29.3383 -70.3359,29.3383 -24.6746,0 -47.497,-6.49941 -68.5002,-19.4982 -21.0032,-12.9988 -36.1685,-32.0009 -45.6778,-57.1717 -9.3274,-24.9888 -13.9911,-61.1573 -13.9911,-108.324l0 -269.006 -87.9984 0z"
+   id="glyph18" />
+   <glyph
+   unicode="n"
+   horiz-adv-x="556"
+   d="M66.0029 0l0 518.994 79.0018 0 0 -73.66c37.9877,56.4936 92.9929,84.6743 164.834,84.6743 31.3229,0 59.9997,-5.67252 86.1627,-16.8356 26.163,-11.1797 45.8266,-25.9977 58.8255,-44.1729 12.9988,-18.1587 22.1774,-39.8399 27.3372,-64.8287 3.17529,-16.3395 4.82908,-44.8344 4.82908,-85.5012l0 -318.67 -87.9984 0 0 315.329c0,35.8377 -3.32413,62.6788 -10.1543,80.3413 -6.84671,17.6625 -19.0021,31.8355 -36.3339,42.5025 -17.3318,10.5016 -37.8388,15.8268 -61.1739,15.8268 -37.3261,0 -69.4925,-11.8412 -96.6643,-35.6724 -27.1718,-23.6658 -40.6668,-68.8309 -40.6668,-135.165l0 -283.163 -87.9984 0z"
+   id="glyph20" />
+   <glyph
+   unicode="o"
+   horiz-adv-x="556"
+   d="M32.9932 259.497c0,95.8374 26.6757,166.835 80.176,213.009 44.5036,38.335 98.9961,57.5024 163.163,57.5024 71.1628,0 129.509,-23.335 174.839,-70.0051 45.1651,-46.5047 67.8221,-111.003 67.8221,-193.163 0,-66.681 -9.98892,-119.007 -29.9998,-157.177 -19.9944,-38.1696 -49.1673,-67.8221 -87.4857,-88.9907 -38.1696,-21.1686 -80.0106,-31.6702 -125.176,-31.6702 -72.6677,0 -131.328,23.1697 -176.162,69.6578 -44.8344,46.5047 -67.1771,113.5 -67.1771,200.837zm89.9995 -0.165379c0,-66.3337 14.5038,-115.997 43.5113,-148.825 29.1564,-33.0097 65.6556,-49.5146 109.829,-49.5146 43.6602,0 79.994,16.5049 109.167,49.68 29.0076,33.1586 43.4948,83.6655 43.4948,151.488 0,64.0019 -14.6692,112.508 -43.8256,145.335 -29.1729,33.0097 -65.5068,49.4981 -108.836,49.4981 -44.1729,0 -80.6721,-16.323 -109.829,-49.1673 -29.0076,-32.8278 -43.5113,-82.3259 -43.5113,-148.494z"
+   id="glyph22" />
+   <glyph
+   unicode="p"
+   horiz-adv-x="556"
+   d="M66.0029 -199.001l0 717.995 79.994 0 0 -68.1529c18.8367,26.3284 40.1707,46.1574 64.0019,59.3216 23.6658,13.1642 52.508,19.8455 86.3281,19.8455 44.3382,0 83.3347,-11.345 117.171,-34.1674 33.8366,-22.6735 59.3382,-54.8398 76.6699,-96.1682 17.1664,-41.5102 25.8323,-86.8408 25.8323,-136.339 0,-52.8387 -9.49278,-100.501 -28.4949,-143.004 -19.0021,-42.3371 -46.6701,-74.8342 -83.004,-97.4912 -36.1685,-22.5081 -74.3381,-33.8366 -114.327,-33.8366 -29.3383,0 -55.6667,6.16865 -78.8364,18.506 -23.335,12.3208 -42.3371,27.8334 -57.3371,46.6535l0 -253.163 -87.9984 0zm79.994 455.339c0,-66.4991 13.495,-115.666 40.3361,-147.502 27.0065,-31.8355 59.6689,-47.8443 98.0039,-47.8443 38.9965,0 72.337,16.5049 99.9884,49.5146 27.8334,32.9932 41.6756,83.9962 41.6756,153.158 0,66.0029 -13.495,115.336 -40.6668,148.163 -27.1718,32.8444 -59.5035,49.1673 -97.1604,49.1673 -37.3427,0 -70.3359,-17.4971 -99.0127,-52.3261 -28.8256,-34.9943 -43.164,-85.6666 -43.164,-152.331z"
+   id="glyph24" />
+   <glyph
+   unicode="r"
+   horiz-adv-x="333"
+   d="M64.9941 0l0 518.994 79.0018 0 0 -79.4979c20.1763,36.83 38.8311,61.1739 55.9975,72.8331 17.1664,11.8412 36.0031,17.6791 56.5102,17.6791 29.6691,0 59.8343,-9.34394 90.4956,-27.8334l-31.3394 -81.1682c-21.334,11.99 -42.6679,17.9933 -63.9853,17.9933 -19.1675,0 -36.3339,-5.8379 -51.5157,-17.3318 -15.1653,-11.4939 -25.9977,-27.5026 -32.4971,-47.9931 -9.82354,-31.174 -14.6692,-65.3414 -14.6692,-102.502l0 -271.173 -87.9984 0z"
+   id="glyph26" />
+   <glyph
+   unicode="s"
+   horiz-adv-x="500"
+   d="M30.9921 154.994l87.0061 14.0076c4.82908,-34.8289 18.506,-61.5046 40.8322,-80.176 22.3428,-18.4894 53.6656,-27.8334 93.6709,-27.8334 40.5014,0 70.5013,8.16975 90.1649,24.6746 19.4982,16.3395 29.3383,35.6724 29.3383,57.8332 0,19.829 -8.83126,35.507 -26.3449,46.8355 -12.3208,7.83899 -42.3206,17.6625 -89.9995,29.8345 -64.3326,16.1576 -108.82,30.1652 -133.825,41.9898 -24.84,12.0065 -43.6602,28.346 -56.4936,49.3327 -12.8334,20.8378 -19.3494,44.0075 -19.3494,69.3436 0,23.1697 5.34176,44.5036 15.8434,64.1672 10.667,19.6636 25.0054,36.0031 43.164,49.0019 13.6603,9.98892 32.3317,18.4894 55.8321,25.5015 23.6658,6.99555 48.8366,10.5016 75.843,10.5016 40.6668,0 76.3226,-5.8379 106.984,-17.6791 30.8433,-11.6593 53.5003,-27.668 68.1694,-47.6624 14.5038,-20.1598 24.6746,-47.0008 30.1652,-80.6721l-85.9973 -11.99c-3.8368,26.9899 -15.1653,48.1585 -33.8366,63.3238 -18.6548,15.1653 -44.9998,22.6735 -79.1671,22.6735 -40.1541,0 -68.9963,-6.66479 -86.1627,-19.9944 -17.1664,-13.3461 -25.8323,-29.0076 -25.8323,-46.8355 0,-11.345 3.50604,-21.6647 10.667,-30.8433 7.17747,-9.3274 18.3406,-17.1664 33.6713,-23.335 8.83126,-3.32413 34.4982,-10.8324 77.4968,-22.4916 62.0008,-16.5049 105.33,-30.1652 130.005,-40.6668 24.6581,-10.5016 43.9909,-25.9977 57.9986,-46.0086 14.1565,-20.1598 21.1686,-45.1651 21.1686,-75.165 0,-29.1564 -8.5005,-56.659 -25.6669,-82.4913 -17.1664,-25.8323 -41.841,-45.8432 -74.0073,-59.9997 -32.3317,-14.173 -68.8309,-21.1686 -109.498,-21.1686 -67.326,0 -118.825,13.9911 -154.167,41.8245 -35.3251,27.9987 -57.8332,69.3436 -67.6733,124.167z"
+   id="glyph28" />
+   <glyph
+   unicode="t"
+   horiz-adv-x="277"
+   d="M257 78.5056l12.0065 -77.6787c-24.6746,-5.15984 -46.8355,-7.82245 -66.1683,-7.82245 -31.8355,0 -56.5102,4.99446 -74.1727,15.1653 -17.4971,10.1708 -29.8345,23.335 -36.9954,39.8234 -7.17747,16.5049 -10.667,51.1684 -10.667,104.007l0 299.006 -65.0107 0 0 67.9875 65.0107 0 0 128.334 87.9984 52.8387 0 -181.173 87.9984 0 0 -67.9875 -87.9984 0 0 -304.001c0,-25.1708 1.50495,-41.3449 4.6637,-48.5058 3.00991,-7.16093 8.00437,-12.8334 14.9999,-17.1664 6.99555,-4.16756 17.001,-6.33403 29.9998,-6.33403 9.6747,0 22.5081,1.17419 38.335,3.50604z"
+   id="glyph30" />
+  </font><style
+     type="text/css"
+     id="style33">
+   <![CDATA[
+    @font-face { font-family:"Arial";font-variant:normal;font-weight:normal;src:url("#FontID0") format(svg)}
+    .str0 {stroke:black;stroke-width:7.62;stroke-linejoin:bevel;stroke-miterlimit:22.9256}
+    .fil1 {fill:none}
+    .fil0 {fill:blue}
+    .fnt0 {font-weight:normal;font-size:604.67px;font-family:'Arial'}
+   ]]>
+  </style></defs>
+ <g
+   id="_0"
+   style="clip-rule:evenodd;display:inline;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision">
+  <metadata
+   id="CorelCorpID_0Corel-Layer" />
+  
+  
+  
+  
+  
+  
+ <polygon
+   class="fil1 str0"
+   points="500,730.32 20500,730.32 20500,20730.32 500,20730.32 "
+   id="polygon2"
+   style="clip-rule:evenodd;display:inline;fill-rule:evenodd;stroke-width:37.6;stroke-dasharray:none;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision" /></g><g
+   id="layer8"
+   style="clip-rule:evenodd;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"><g
+     id="layer7"
+     style="clip-rule:evenodd;display:inline;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     transform="matrix(1.8029068,0,0,0.99845495,-4996.4882,26.490065)"><rect
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:29.8118"
+       id="rect6"
+       width="3492.2783"
+       height="8873.9453"
+       x="3842.8845"
+       y="10164.097" /></g><g
+     id="g1"
+     style="clip-rule:evenodd;display:inline;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     transform="matrix(0.25352322,0,0,0.25352349,2418.0046,11249.613)"><polygon
+       class="fil1 str0"
+       points="20500,20730.32 500,20730.32 500,730.32 20500,730.32 "
+       id="polygon1"
+       style="clip-rule:evenodd;display:inline;fill-rule:evenodd;stroke-width:37.6;stroke-dasharray:none;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision" /></g><g
+     id="g2"
+     style="clip-rule:evenodd;display:inline;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     transform="matrix(0.25352322,0,0,0.25352349,2418.0046,11249.613)"><line
+       class="fil1 str0"
+       x1="500"
+       y1="730.32001"
+       x2="20500"
+       y2="20730.32"
+       id="line1"
+       style="clip-rule:evenodd;display:inline;fill-rule:evenodd;stroke-width:37.6;stroke-dasharray:none;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision" /></g><g
+     id="g3"
+     style="clip-rule:evenodd;display:inline;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     transform="matrix(0.25352322,0,0,0.25352349,2418.0046,11249.613)"><path
+       style="clip-rule:evenodd;display:inline;fill:#d40000;fill-rule:evenodd;stroke:#000000;stroke-width:36.5;stroke-dasharray:none;stroke-opacity:1;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+       d="m 500,10730.32 10000,10000 z"
+       id="path3" /></g><g
+     id="g4"
+     style="clip-rule:evenodd;display:inline;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     transform="matrix(0.25352322,0,0,0.25352349,2418.0046,11249.613)"><line
+       class="fil1 str0"
+       x1="20500"
+       y1="730.32001"
+       x2="5500"
+       y2="15730.32"
+       id="line3"
+       style="clip-rule:evenodd;display:inline;fill-rule:evenodd;stroke-width:37.6;stroke-dasharray:none;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision" /></g><g
+     id="g5"
+     style="clip-rule:evenodd;display:inline;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     transform="matrix(0.25352322,0,0,0.25352349,2418.0046,11249.613)"><path
+       style="clip-rule:evenodd;fill:#d40000;fill-rule:evenodd;stroke:#000000;stroke-width:36.5001;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+       d="m 10500,20730.32 5000,-5000"
+       id="path5" /></g><g
+     id="g6"
+     style="clip-rule:evenodd;display:inline;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     transform="matrix(0.25352322,0,0,0.25352349,2418.0046,11249.613)"><line
+       class="fil1 str0"
+       x1="5500"
+       y1="15730.32"
+       x2="5500"
+       y2="5730.3198"
+       id="line5"
+       style="clip-rule:evenodd;display:inline;fill-rule:evenodd;stroke-width:37.6;stroke-dasharray:none;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision" /></g></g><g
+   id="layer9"
+   style="clip-rule:evenodd;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"><g
+     id="layer6"
+     style="clip-rule:evenodd;display:inline;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     transform="matrix(0.25350364,0,0,0.25354306,2418.6811,2358.7504)"><polygon
+       class="fil1 str0"
+       points="500,20730.32 500,730.32 20500,730.32 20500,20730.32 "
+       id="polygon42"
+       style="clip-rule:evenodd;display:inline;fill-rule:evenodd;stroke-width:37.6;stroke-dasharray:none;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision" /></g><g
+     id="layer5"
+     style="clip-rule:evenodd;display:inline;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     transform="matrix(0.25350364,0,0,0.25354306,2418.6811,2358.7504)"><line
+       class="fil1 str0"
+       x1="500"
+       y1="730.32001"
+       x2="20500"
+       y2="20730.32"
+       id="line44"
+       style="clip-rule:evenodd;display:inline;fill-rule:evenodd;stroke-width:37.6;stroke-dasharray:none;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision" /></g><g
+     id="layer4"
+     style="clip-rule:evenodd;display:inline;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     transform="matrix(0.25350364,0,0,0.25354306,2418.6811,2358.7504)"><path
+       style="clip-rule:evenodd;display:inline;fill:#d40000;fill-rule:evenodd;stroke:#000000;stroke-width:36.5;stroke-dasharray:none;stroke-opacity:1;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+       d="m 500,10730.32 10000,10000 z"
+       id="path1" /></g><g
+     id="layer3"
+     style="clip-rule:evenodd;display:inline;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     transform="matrix(0.25350364,0,0,0.25354306,2418.6811,2358.7504)"><line
+       class="fil1 str0"
+       x1="20500"
+       y1="730.32001"
+       x2="5500"
+       y2="15730.32"
+       id="line46"
+       style="clip-rule:evenodd;display:inline;fill-rule:evenodd;stroke-width:37.6;stroke-dasharray:none;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision" /></g><g
+     id="layer2"
+     style="clip-rule:evenodd;display:inline;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     transform="matrix(0.25350364,0,0,0.25354306,2418.6811,2358.7504)"><path
+       style="clip-rule:evenodd;fill:#d40000;fill-rule:evenodd;stroke:#000000;stroke-width:36.5001;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+       d="m 10500,20730.32 5000,-5000"
+       id="path2" /></g><g
+     id="layer1"
+     style="clip-rule:evenodd;display:inline;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     transform="matrix(0.25350364,0,0,0.25354306,2418.6811,2358.7504)"><line
+       class="fil1 str0"
+       x1="5500"
+       y1="15730.32"
+       x2="5500"
+       y2="5730.3198"
+       id="line48"
+       style="clip-rule:evenodd;display:inline;fill-rule:evenodd;stroke-width:37.6;stroke-dasharray:none;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision" /></g></g>
+<metadata
+   id="metadata159"><rdf:RDF><cc:Work
+       rdf:about=""><cc:license
+         rdf:resource="http://creativecommons.org/licenses/by-nc/4.0/" /><dc:rights><cc:Agent><dc:title>https://www.freepatternsarea.com/license-agreement/</dc:title></cc:Agent></dc:rights><dc:creator><cc:Agent><dc:title>freepatternsarea.com</dc:title></cc:Agent></dc:creator><dc:publisher><cc:Agent><dc:title>freepatternsarea.com</dc:title></cc:Agent></dc:publisher><dc:title>Tangram Puzzle SVG Template</dc:title><dc:description>Tangram SVG pattern for making tangrams. Unique puzzle shape images designed to make with 7 piece tangrams.</dc:description></cc:Work><cc:License
+       rdf:about="http://creativecommons.org/licenses/by-nc/4.0/"><cc:permits
+         rdf:resource="http://creativecommons.org/ns#Reproduction" /><cc:permits
+         rdf:resource="http://creativecommons.org/ns#Distribution" /><cc:requires
+         rdf:resource="http://creativecommons.org/ns#Notice" /><cc:requires
+         rdf:resource="http://creativecommons.org/ns#Attribution" /><cc:prohibits
+         rdf:resource="http://creativecommons.org/ns#CommercialUse" /><cc:permits
+         rdf:resource="http://creativecommons.org/ns#DerivativeWorks" /></cc:License></rdf:RDF></metadata></svg>
